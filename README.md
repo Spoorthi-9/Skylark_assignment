@@ -55,3 +55,40 @@ The application follows a decoupled full-stack architecture running on a unified
          │     Monday.com API    │           │     Groq LLM API      │
          │   (GraphQL Endpoint)  │           │ (llama-3.3-70b Engine)│
          └───────────────────────┘           └───────────────────────┘
+
+
+Monday.com Setup Instructions
+To run this agent, you must import the two provided CSV datasets into Monday.com as separate boards.
+
+1. Create Boards
+Log into your Monday.com Workspace.
+
+Click + Add -> New Board -> Name it Deals.
+
+Import the Deal Funnel CSV file into this board.
+
+Click + Add -> New Board -> Name it Work Orders.
+
+Import the Work Order Tracker CSV file into this board.
+
+2. Extract Board IDs
+Open the Deals board in your browser. Copy the numerical Board ID from the URL:
+https://yourworkspace.monday.com/boards/5030221757 ➔ Deals Board ID: 5030221757
+
+Open the Work Orders board and copy its ID from the URL in the same way.
+
+🛠️ Local Installation & Run Guide
+Prerequisites
+Python 3.10+
+
+Monday.com API Personal Access Token
+
+Groq API Key (Free at console.groq.com)
+
+Steps:
+1) Clone the repository
+2)Install dependencies
+3)Configure Environment variables
+4)Launch the application
+
+
