@@ -15,3 +15,43 @@ An AI-powered Business Intelligence agent designed for founders and executives t
 git clone <your-repo-link>
 cd skylark-monday-bi-agent
 pip install -r requirements.txt
+# 🛸 Skylark Drones - Business Intelligence Agent
+> Founder-Level Intelligence Agent for Multi-Board Monday.com Analytics & Leadership Updates
+
+A full-stack, AI-powered Business Intelligence agent designed to help executives and founders query messy, multi-board operational and sales data across Monday.com boards (Deals & Work Orders).
+
+---
+
+## 🏗️ System Architecture
+
+The application follows a decoupled full-stack architecture running on a unified Python backend engine, integrating directly with Monday.com's GraphQL API and Groq's LLM inference engine.
+
+```text
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                              FRONTEND LAYER                                 │
+│                                                                             │
+│   Streamlit Web Client (Conversational UI, Leadership Brief, Data Health)   │
+└──────────────────────────────────────┬──────────────────────────────────────┘
+                                       │
+                                       ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                              BACKEND ENGINE                                 │
+│                                                                             │
+│  ┌─────────────────────────┐    ┌────────────────────────────────────────┐  │
+│  │    monday_client.py     │    │            data_cleaner.py             │  │
+│  │ (GraphQL v2 Connector)  │───>│      (Data Resilience & Normalizer)    │  │
+│  └─────────────────────────┘    └───────────────────┬────────────────────┘  │
+│                                                     │                       │
+│                                                     ▼                       │
+│                                 ┌──────────────────────────────────────┐    │
+│                                 │               agent.py               │    │
+│                                 │     (Groq / Llama 3.3 70B Engine)    │    │
+│                                 └──────────────────────────────────────┘    │
+└──────────────────────────────────────┬──────────────────────────────────────┘
+                                       │
+                     ┌─────────────────┴─────────────────┐
+                     ▼                                   ▼
+         ┌───────────────────────┐           ┌───────────────────────┐
+         │     Monday.com API    │           │     Groq LLM API      │
+         │   (GraphQL Endpoint)  │           │ (llama-3.3-70b Engine)│
+         └───────────────────────┘           └───────────────────────┘
