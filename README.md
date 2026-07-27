@@ -13,7 +13,7 @@ An AI-powered Business Intelligence agent designed for founders and executives t
 ### 1. Clone & Install Dependencies
 ```bash
 git clone <your-repo-link>
-cd skylark-monday-bi-agent
+cd Skylark_assignment
 pip install -r requirements.txt
 # 🛸 Skylark Drones - Business Intelligence Agent
 > Founder-Level Intelligence Agent for Multi-Board Monday.com Analytics & Leadership Updates
